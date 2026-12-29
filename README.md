@@ -8,6 +8,7 @@ Herramienta para **notificar a los autores citados** que su trabajo ha sido refe
 - **Con asistencia de:** Microsoft M365 Copilot (versiones iniciales), Claude Sonnet 5.5 y Claude Sonnet 5.6 (Anthropic).
 - **Lenguaje:** Python 3.8 o superior
 - **Interfaz:** menús en consola, en **catalán, castellano o inglés**
+- **DOI:** [10.5281/zenodo.25767831](https://doi.org/10.5281/zenodo.25767831)
 
 ---
 
