@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Si utiliza este programa, cítelo."
 title: "ArticleCited"
-version: "3.3"
+version: "3.3.1"
 license: CC-BY-4.0
 authors:
   - family-names: "Martínez-Olmo"
