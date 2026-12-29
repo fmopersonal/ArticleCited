@@ -1,0 +1,11 @@
+referencias.txt
+Output/
+Conf/
+.venv-build/
+build/
+dist/
+dmg/
+__pycache__/
+*.spec
+*.exe
+*.dmg
