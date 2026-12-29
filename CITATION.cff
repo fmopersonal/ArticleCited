@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si utiliza este programa, cítelo."
+title: "ArticleCited"
+version: "3.3"
+license: CC-BY-4.0
+authors:
+  - family-names: "Martínez-Olmo"
+    given-names: "Francesc"
+  - family-names: "González-Catalán"
+    given-names: "Felipe"
+  - family-names: "Lillo-Fuentes"
+    given-names: "Fernando"
