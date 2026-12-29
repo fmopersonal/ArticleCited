@@ -1,4 +1,4 @@
-# ArticleCited v3.3
+# ArticleCited v3.3.1
 
 Herramienta para **notificar a los autores citados** que su trabajo ha sido referenciado en un artículo publicado. A partir de la lista de referencias del artículo citante, el programa localiza cada artículo citado (con o sin DOI), recupera sus autores y su correo de contacto y genera los mensajes de notificación en el idioma que corresponda.
 
