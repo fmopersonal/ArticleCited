@@ -1,0 +1,6 @@
+requests
+pandas
+openpyxl
+tqdm
+langdetect
+python-docx
